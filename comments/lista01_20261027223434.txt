@@ -1,0 +1,4 @@
+/__w/TBDES_LISTAS_PDM/TBDES_LISTAS_PDM/lista01/grader: /lib/x86_64-linux-gnu/libm.so.6: version `GLIBC_2.38' not found (required by /__w/TBDES_LISTAS_PDM/TBDES_LISTAS_PDM/lista01/grader)
+/__w/TBDES_LISTAS_PDM/TBDES_LISTAS_PDM/lista01/grader: /lib/x86_64-linux-gnu/libc.so.6: version `GLIBC_2.38' not found (required by /__w/TBDES_LISTAS_PDM/TBDES_LISTAS_PDM/lista01/grader)
+/__w/TBDES_LISTAS_PDM/TBDES_LISTAS_PDM/lista01/grader: /lib/x86_64-linux-gnu/libm.so.6: version `GLIBC_2.38' not found (required by /tmp/onefile_166_1793141568_736970/libpython3.12.so.1.0)
+/__w/TBDES_LISTAS_PDM/TBDES_LISTAS_PDM/lista01/grader: /lib/x86_64-linux-gnu/libc.so.6: version `GLIBC_2.38' not found (required by /tmp/onefile_166_1793141568_736970/libpython3.12.so.1.0)
