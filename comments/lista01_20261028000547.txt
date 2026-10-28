@@ -1,0 +1,93 @@
+Testando exercício 1...
+Execução de ex1.sql: sem erro.
+    ✅ Existe exatamente uma coluna, chamada mensagem, do tipo TEXT
+    ✅ A coluna aceita e devolve uma mensagem de texto
+[ex1] 2/2 verificações aprovadas.
+Testando exercício 2...
+Execução de ex2.sql: sem erro.
+    ✅ id_categoria tem tipo numérico e é a chave primária
+    ✅ Dois registros sem ID explícito recebem identificadores distintos
+    ✅ Nome válido aleatório #2 é aceito
+    ✅ Nome válido aleatório #4 é aceito
+    ✅ Nome aleatório acima de 50 caracteres #4 é rejeitado
+    ✅ Nome válido aleatório #3 é aceito
+    ✅ Nome aleatório acima de 50 caracteres #1 é rejeitado
+    ✅ Nome aleatório acima de 50 caracteres #5 é rejeitado
+    ✅ Nome curto válido é aceito
+    ✅ Nome duplicado é rejeitado
+    ✅ Nome com exatamente 50 caracteres é aceito
+    ✅ Valor NULL para nome é rejeitado
+    ✅ Nome válido aleatório #5 é aceito
+    ✅ Nome válido aleatório #1 é aceito
+    ✅ Nome com 51 caracteres é rejeitado
+    ✅ Nome aleatório acima de 50 caracteres #3 é rejeitado
+    ✅ Nome aleatório acima de 50 caracteres #2 é rejeitado
+[ex2] 17/17 verificações aprovadas.
+Testando exercício 3...
+Execução de ex3.sql: sem erro.
+    ✅ id_cliente tem tipo numérico e é a chave primária
+    ✅ Dois clientes sem ID explícito recebem IDs distintos
+    ✅ Omissão de data_cadastro aplica CURRENT_DATE
+    ✅ Nome com 100 caracteres e e-mail com 255 caracteres são aceitos
+    ✅ Nome com mais de 100 caracteres é rejeitado
+    ✅ E-mail com mais de 255 caracteres é rejeitado
+    ✅ Nome NULL é rejeitado
+    ✅ E-mail NULL é rejeitado
+    ✅ E-mail duplicado é rejeitado
+    ✅ A coluna data_cadastro é do tipo DATE
+    ✅ Cliente válido aleatório #1 é aceito
+    ✅ Cliente válido aleatório #2 é aceito
+    ✅ Cliente válido aleatório #3 é aceito
+    ✅ Cliente válido aleatório #4 é aceito
+[ex3] 14/14 verificações aprovadas.
+Testando exercício 4...
+Execução de ex4.sql: sem erro.
+    ✅ id_produto é numérico e chave primária; preco é numérico
+    ✅ Preço positivo com categoria existente é aceito
+    ✅ Preço zero é rejeitado
+    ✅ Preço negativo é rejeitado
+    ✅ Preço NULL é rejeitado
+    ✅ Nome NULL é rejeitado
+    ✅ Categoria inexistente é rejeitada pela chave estrangeira
+    ✅ Identificador de produto é gerado automaticamente
+[ex4] 8/8 verificações aprovadas.
+Testando exercício 5...
+Execução de ex5.sql: sem erro.
+    ✅ id_pedido é numérico e chave primária
+    ✅ Status 'Pendente' é aceito
+    ✅ Status 'Pago' é aceito
+    ✅ Status 'Enviado' é aceito
+    ✅ Status 'Cancelado' é aceito
+    ✅ Status fora da lista é rejeitado
+    ✅ Status com capitalização diferente é rejeitado
+    ✅ Data do pedido NULL é rejeitada
+    ✅ Cliente inexistente é rejeitado pela chave estrangeira
+    ✅ Identificador do pedido é gerado automaticamente
+    ✅ A coluna status armazena texto
+[ex5] 11/11 verificações aprovadas.
+Testando exercício 6...
+Execução de ex6.sql: ERRO: Arquivo não encontrado: ex6.sql
+❌ [ex6] Arquivo não executou corretamente; nota 0.
+Testando exercício 7...
+Execução de ex7.sql: ERRO: Arquivo não encontrado: ex7.sql
+❌ [ex7] Arquivo não executou corretamente; nota 0.
+Testando exercício 8...
+Aviso: ex8.sql não está acessível para análise estática; será usada a verificação comportamental das sequências.
+Execução de ex8.sql: ERRO: Arquivo não encontrado: ex8.sql
+❌ [ex8] Arquivo não executou corretamente; nota 0.
+Testando exercício 9...
+Execução de ex9.sql: ERRO: Arquivo não encontrado: ex9.sql
+❌ [ex9] Arquivo não executou corretamente; nota 0.
+Testando exercício 10...
+Execução de ex10.sql: ERRO: Arquivo não encontrado: ex10.sql
+❌ [ex10] Arquivo não executou corretamente; nota 0.
+Testando exercício 11...
+Aviso: ex8.sql falhou ao preparar dados para um exercício posterior.
+Aviso: ex9.sql falhou ao preparar dados para um exercício posterior.
+Execução de ex11.sql: ERRO: Arquivo não encontrado: ex11.sql
+❌ [ex11] Arquivo não executou corretamente; nota 0.
+Atualizando notas no painel...
+{'repository': 'PedroMorrison10/TBDES_LISTAS_PDM', 'run': '40606526771'}
+Continuando sem aguardar a resposta do painel.
+Nota total: 5.00
+{"scores": {"ex1": 1.0, "ex2": 1.0, "ex3": 1.0, "ex4": 1.0, "ex5": 1.0, "ex6": 0.0, "ex7": 0.0, "ex8": 0.0, "ex9": 0.0, "ex10": 0.0, "ex11": 0.0}}
